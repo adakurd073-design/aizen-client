@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "clienttweaks",
+  "version": "${version}",
+  "name": "Aizen Client",
+  "description": "Aizen Client: keystrokes, CPS, armor/totem HUD, potion effects, coordinates, ping, zoom, fullbright, toggle sprint.",
+  "authors": ["Aizen"],
+  "license": "MIT",
+  "icon": "assets/clienttweaks/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.clienttweaks.ClientTweaksClient"] },
+  "mixins": ["clienttweaks.mixins.json", "clienttweaks.visual.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

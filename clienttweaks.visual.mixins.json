@@ -1,0 +1,18 @@
+{
+  "required": false,
+  "package": "com.clienttweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "InGameOverlayRendererMixin",
+    "HeldItemRendererMixin",
+    "PopStatusMixin",
+    "FreeLookEntityMixin",
+    "FreeLookCameraMixin",
+    "ParticleTickMixin",
+    "AttackMixin",
+    "CrosshairMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

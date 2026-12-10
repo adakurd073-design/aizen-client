@@ -1,0 +1,14 @@
+{
+  "required": false,
+  "package": "com.clienttweaks.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "GameRendererMixin",
+    "MinecraftClientMixin",
+    "ScreenMixin",
+    "PressableWidgetMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}
