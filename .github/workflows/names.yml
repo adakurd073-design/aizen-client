@@ -12,7 +12,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
         with:
           gradle-version: 9.2.0
-      - run: unzip -o '*2styles*.zip' -d project
+      - name: find zip
+        run: |
+          ls -R
+          Z=""
+          while IFS= read -r f; do
+            if unzip -p "$f" "*Config.java" | grep -q cosmeticLines; then Z="$f"; fi
+          done < <(find . -name "*.zip")
+          if [ -z "$Z" ]; then echo "2styles zip is NOT in the repo"; exit 1; fi
+          unzip -oq "$Z" -d project
       - run: gradle migrateMappings --mappings "net.minecraft:mappings:1.21.11"
         working-directory: project
       - uses: actions/upload-artifact@v4
